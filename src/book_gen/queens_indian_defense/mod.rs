@@ -81,6 +81,7 @@ pub static QUEENS_INDIAN_DEFENSE: Variation = Variation {
         &SPASSKY_SYSTEM,
         &TRADITIONAL_VARIATION,
         &YATES_VARIATION,
+        &WITH_E3,
     ],
     lines: &[Line {
         parent: &QUEENS_INDIAN_DEFENSE,
@@ -210,3 +211,5 @@ pub mod traditional_variation;
 pub use traditional_variation::TRADITIONAL_VARIATION;
 pub mod yates_variation;
 pub use yates_variation::YATES_VARIATION;
+pub mod with_e3;
+pub use with_e3::WITH_E3;

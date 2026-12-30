@@ -82,7 +82,7 @@ pub static TWO_KNIGHTS_DEFENSE: Variation = Variation {
         &OPEN_VARIATION,
         &PAOLI_VARIATION,
         &PERREUX_VARIATION,
-        &PINCUS_VARIATION,
+        &PINKUS_VARIATION,
         &POLERIO_DEFENSE,
         &PONZIANI_STEINITZ_GAMBIT,
         &STEINITZ_VARIATION,
@@ -652,8 +652,8 @@ pub mod paoli_variation;
 pub use paoli_variation::PAOLI_VARIATION;
 pub mod perreux_variation;
 pub use perreux_variation::PERREUX_VARIATION;
-pub mod pincus_variation;
-pub use pincus_variation::PINCUS_VARIATION;
+pub mod pinkus_variation;
+pub use pinkus_variation::PINKUS_VARIATION;
 pub mod polerio_defense;
 pub use polerio_defense::POLERIO_DEFENSE;
 pub mod ponziani_steinitz_gambit;

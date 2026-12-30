@@ -68,7 +68,7 @@ pub static MODERN_ATTACK: Variation = Variation {
         &BARDELEBEN_VARIATION,
         &CENTER_ATTACK,
         &CENTER_VARIATION,
-        &MURREY_VARIATION,
+        &MUREY_VARIATION,
         &STEINITZ_VARIATION,
         &SYMMETRICAL_VARIATION,
         &TAL_GAMBIT,
@@ -266,8 +266,8 @@ pub mod center_attack;
 pub use center_attack::CENTER_ATTACK;
 pub mod center_variation;
 pub use center_variation::CENTER_VARIATION;
-pub mod murrey_variation;
-pub use murrey_variation::MURREY_VARIATION;
+pub mod murey_variation;
+pub use murey_variation::MUREY_VARIATION;
 pub mod steinitz_variation;
 pub use steinitz_variation::STEINITZ_VARIATION;
 pub mod symmetrical_variation;
